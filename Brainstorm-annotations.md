@@ -9,6 +9,11 @@
 ## Animacy:
 1. Could be fished out from WordNet(s).
 2. A set of verbs will take animate subjects.
+## Gender
+1. Hypothesis: If we profile the gender of nouns, we can improve the translation of the pronouns that refer to them.
+2. Es, Fr and De have Gender (2, 2 and 3 respectively). English has gendered pronouns that refer to people and boats. We can retrieve the gender from a finer POS, a lexicon, or a suffix model.
+
+
 
 # Dependency parsing (HM) for En, De, Fr, Es
 1. Modify treebanks so that they only use lemmas and not token-lemma pairs .
