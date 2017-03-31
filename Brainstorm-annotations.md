@@ -15,7 +15,7 @@
 
 
 
-#TODO: Dependency parsing (HM) for En, De, Fr, Es
+# TODO: Dependency parsing (HM) for En, De, Fr, Es
 1. Modify treebanks so that they only use lemmas and not token-lemma pairs .
 2. Train dep parsers for all languages.
 3. Train pos taggers for all languages.
