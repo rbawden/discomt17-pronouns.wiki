@@ -1,3 +1,23 @@
+
+Summary
+
+### de-en
+
+Overall best score (Macro-R) = Turku (73.01), UKyoto (73.13), Uhelsinki (69.75)
+
+For individual labels:
+* OTHER: high P for Turku and UKyoto, high R for CUNI and UU-Stymne
+* he: high R for Turku and UKyoto
+* it: high P for Turku, UKyoto, Cuni, high R for Ukyoto and UHelsinki
+* she: high P for Turku, high R for Ukyoto and Turku
+* there: high R for CUNI
+* these: N/A (rubbish for all systems)
+* they: highest R for Ukyoto and Turku
+* this: highest R for Turku
+* you: highest R for Ukyoto and Uuppsala
+
+----
+
 de-en
 
 | Precision | OTHER | he | it | she | there | these | they | this | you |
