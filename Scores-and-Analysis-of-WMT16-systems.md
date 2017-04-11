@@ -29,7 +29,7 @@ Individual labels:
 * man: high P for UU-Hardmeier and UHelsinki, high R for Turku
 * sie: high P for UU-Hardmeier, Ukyoto, high R for TurkuNLP, UU-Stymne
 
-Rarest and most difficult classes (larger weight in final score): **man*, er
+Rarest and most difficult classes (larger weight in final score): **man**, er
 
 ## en-fr
 Overall best score (Macro-R) = Turku (65.70), UU-Stymne (63.35)
@@ -40,6 +40,9 @@ Individual labels:
 * elles: high R for Turku
 
 Rarest and most difficult classes (larger weight in final score): **on**, **elle**, **elles**
+
+Remarks:
+* Coreference chains could help the prediction of _elle_
 
 ## fr-en
 Overall best score (Macro-R) = Turku (72.03), UKyoto (65.63)
