@@ -1,11 +1,11 @@
 
-Summary
+# Summary of scores and difficult classes
 
 ### de-en
 
 Overall best score (Macro-R) = Turku (73.01), UKyoto (73.13), Uhelsinki (69.75)
 
-For individual labels:
+Individual labels:
 * OTHER: high P for Turku and UKyoto, high R for CUNI and UU-Stymne
 * he: high R for Turku and UKyoto
 * it: high P for Turku, UKyoto, Cuni, high R for Ukyoto and UHelsinki
@@ -17,6 +17,39 @@ For individual labels:
 * you: highest R for Ukyoto and Uuppsala
 
 Rarest and most difficult classes (larger weight in final score): **this**, there, she and he
+
+
+## en-de
+Overall best score (Macro-R) = Turku (73.01), UKyoto (52.50)
+
+Individual labels:
+* OTHER: high P for Turku, UU-Hardmeier, high R for Uedin, UU-Hardmeier
+* er: high P for UU-Stymne, and Uedin
+* es: high P for Uedin and UU-Stymne, high R for UU-Cap and UU-Hardmeier
+* man: high P for UU-Hardmeier and UHelsinki, high R for Turku
+* sie: high P for UU-Hardmeier, Ukyoto, high R for TurkuNLP, UU-Stymne
+
+Rarest and most difficult classes (larger weight in final score): **man*, er
+
+## en-fr
+Overall best score (Macro-R) = Turku (65.70), UU-Stymne (63.35)
+
+Individual labels:
+* on: difficult for all systems (R)
+* elle: high R for LIMSI, UU-Stymne, Ukyoto
+* elles: high R for Turku
+
+Rarest and most difficult classes (larger weight in final score): **on**, **elle**, **elles**
+
+## fr-en
+Overall best score (Macro-R) = Turku (72.03), UKyoto (65.63)
+
+Individual labels:
+* this: only UUppsala managed to predict them (and not many)
+* there: high P and R for all but UU-Stymne
+* she: high R for Turku and Ukyoto
+
+Rarest and most difficult classes (larger weight in final score): **this**, there, **she**
 ----
 
 de-en
