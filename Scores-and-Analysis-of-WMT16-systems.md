@@ -11,11 +11,12 @@ For individual labels:
 * it: high P for Turku, UKyoto, Cuni, high R for Ukyoto and UHelsinki
 * she: high P for Turku, high R for Ukyoto and Turku
 * there: high R for CUNI
-* these: N/A (rubbish for all systems)
+* these: N/A 
 * they: highest R for Ukyoto and Turku
 * this: highest R for Turku
 * you: highest R for Ukyoto and Uuppsala
 
+Rarest and most difficult classes (larger weight in final score): **this**, there, she and he
 ----
 
 de-en
